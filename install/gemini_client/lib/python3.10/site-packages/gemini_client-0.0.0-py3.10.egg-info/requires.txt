@@ -1,0 +1,10 @@
+setuptools
+google-generativeai
+sounddevice
+numpy
+scipy
+SpeechRecognition
+fastmcp
+
+[test]
+pytest

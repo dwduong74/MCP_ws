@@ -1,0 +1,29 @@
+[2.852s] Invoking command in '/home/dwduong74/MCP_ws/src/gemini_client': PYTHONPATH=/home/dwduong74/MCP_ws/build/gemini_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dwduong74/MCP_ws/install/gemini_client/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gemini_client build --build-base /home/dwduong74/MCP_ws/build/gemini_client/build install --record /home/dwduong74/MCP_ws/build/gemini_client/install.log --single-version-externally-managed install_data
+[3.417s] running egg_info
+[3.447s] writing ../../build/gemini_client/gemini_client.egg-info/PKG-INFO
+[3.448s] writing dependency_links to ../../build/gemini_client/gemini_client.egg-info/dependency_links.txt
+[3.448s] deleting ../../build/gemini_client/gemini_client.egg-info/entry_points.txt
+[3.449s] writing requirements to ../../build/gemini_client/gemini_client.egg-info/requires.txt
+[3.449s] writing top-level names to ../../build/gemini_client/gemini_client.egg-info/top_level.txt
+[3.509s] reading manifest file '../../build/gemini_client/gemini_client.egg-info/SOURCES.txt'
+[3.510s] adding license file 'LICENSE'
+[3.511s] writing manifest file '../../build/gemini_client/gemini_client.egg-info/SOURCES.txt'
+[3.511s] running build
+[3.511s] running build_py
+[3.511s] copying gemini_client/client.py -> /home/dwduong74/MCP_ws/build/gemini_client/build/lib/gemini_client
+[3.512s] copying gemini_client/__init__.py -> /home/dwduong74/MCP_ws/build/gemini_client/build/lib/gemini_client
+[3.512s] running install
+[3.520s] running install_lib
+[3.550s] copying /home/dwduong74/MCP_ws/build/gemini_client/build/lib/gemini_client/client.py -> /home/dwduong74/MCP_ws/install/gemini_client/lib/python3.10/site-packages/gemini_client
+[3.551s] byte-compiling /home/dwduong74/MCP_ws/install/gemini_client/lib/python3.10/site-packages/gemini_client/client.py to client.cpython-310.pyc
+[3.555s] running install_data
+[3.555s] copying resource/gemini_client -> /home/dwduong74/MCP_ws/install/gemini_client/share/ament_index/resource_index/packages
+[3.555s] copying package.xml -> /home/dwduong74/MCP_ws/install/gemini_client/share/gemini_client
+[3.555s] copying launch/voice_client.launch.py -> /home/dwduong74/MCP_ws/install/gemini_client/share/gemini_client/launch
+[3.555s] copying launch/ros_bright.launch.py -> /home/dwduong74/MCP_ws/install/gemini_client/share/gemini_client/launch
+[3.556s] running install_egg_info
+[3.595s] removing '/home/dwduong74/MCP_ws/install/gemini_client/lib/python3.10/site-packages/gemini_client-0.0.0-py3.10.egg-info' (and everything under it)
+[3.595s] Copying ../../build/gemini_client/gemini_client.egg-info to /home/dwduong74/MCP_ws/install/gemini_client/lib/python3.10/site-packages/gemini_client-0.0.0-py3.10.egg-info
+[3.596s] running install_scripts
+[3.868s] writing list of installed files to '/home/dwduong74/MCP_ws/build/gemini_client/install.log'
+[3.896s] Invoked command in '/home/dwduong74/MCP_ws/src/gemini_client' returned '0': PYTHONPATH=/home/dwduong74/MCP_ws/build/gemini_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dwduong74/MCP_ws/install/gemini_client/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gemini_client build --build-base /home/dwduong74/MCP_ws/build/gemini_client/build install --record /home/dwduong74/MCP_ws/build/gemini_client/install.log --single-version-externally-managed install_data
